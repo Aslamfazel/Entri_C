@@ -10,9 +10,10 @@ Code, Compile, Run and Debug online from anywhere in world.
 
 int main()
 {
-    for(int i=0;i<5;i++)
+    int n;
+    for(int i=0;i<n;i++)
     {
-      for(int j=5;j>i;j--)
+      for(int j=n;j>i;j--)
         {
           printf(" ");
         }
